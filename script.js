@@ -154,13 +154,13 @@
     '关于': 'About ',
     '讲者': 'the Speaker',
     '我叫周鹏，公众号「': 'I am Zhou Peng, creator of the ',
-    '老周聊架构': 'Laizhou on Architecture',
+    '老周聊架构': 'Laozhou on Architecture',
     '」主理人，腾讯云架构师深圳同盟理事。': ' column, and a council member of the Tencent Cloud Architect Shenzhen Alliance.',
     '常驻深圳，长期关注分布式系统、云原生架构、可观测性，以及这两年最让人着迷的 Agent 工程化。相比“新概念”，我更在意它能不能跑在生产环境里：为什么错、怎么定位、如何重构。': 'Based in Shenzhen, I focus on distributed systems, cloud-native architecture, observability, and—most recently—the engineering of agents. More than buzzwords, I care whether things hold up in production: why they fail, how to locate the problem, and how to rebuild.',
     '从 2026 年 5 月到 11 月，我把在社区和峰会现场讲过的话题留在这里——有硬核的底层存储设计，有辩论桌上的数据开放之问，也有多智能体从上下文膨胀到精准编排的一手实践。': 'From May to November 2026, I kept the topics I presented at community meetups and summits here—deep dives into storage internals, debates on data sharing, and hands-on practice in taking multi-agent systems from context bloat to precise orchestration.',
     '往下看完整演讲档案': 'See the full talk archive',
     '身份': 'Role',
-    '「老周聊架构」主理人': 'Creator of “Laizhou on Architecture”',
+    '「老周聊架构」主理人': 'Creator of “Laozhou on Architecture”',
     '腾讯云架构师深圳同盟理事': 'Council member, Tencent Cloud Architect Shenzhen Alliance',
     '城市': 'City',
     '中国 · 深圳': 'China · Shenzhen',
@@ -236,7 +236,7 @@
     '11 / 架构重构': '11 / Architecture reset',
     '下一场，现场见。': 'See you at the next one.',
     '回到顶部': 'Back to top',
-    '© 2026 周鹏 ·「老周聊架构」': '© 2026 Zhou Peng · “Laizhou on Architecture”',
+    '© 2026 周鹏 ·「老周聊架构」': '© 2026 Zhou Peng · “Laozhou on Architecture”',
     'SHENZHEN, CHINA · 演讲档案 01—05': 'SHENZHEN, CHINA · Talk archive 01—05'
   };
 
