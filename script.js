@@ -24,6 +24,7 @@
   /* ---------- active nav link ---------- */
   const navLinks = Array.from(document.querySelectorAll('.nav__link'));
   const sections = navLinks
+    .filter((link) => (link.getAttribute('href') || '').startsWith('#'))
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
 
@@ -142,6 +143,7 @@
     '周鹏的演讲档案': 'Zhou Peng · Talk Archive',
     '关于讲者': 'About the Speaker',
     '演讲档案': 'Talk Archive',
+    '观点库': 'Idea Library',
     '主题脉络': 'Theme Thread',
     '商务合作': 'Business',
     '商务': 'Business ',
@@ -278,6 +280,10 @@
       dot.setAttribute('aria-label', lang === 'en' ? 'View photo ' + (i + 1) : '查看第 ' + (i + 1) + ' 张现场照片');
     });
     try { localStorage.setItem('speech-trace-lang', lang); } catch (e) { /* storage unavailable */ }
+    if (window.QuotesUI) {
+      window.QuotesUI.syncLang(lang);
+      window.QuotesUI.refresh();
+    }
     updateCount();
   }
 
@@ -356,6 +362,12 @@
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') closeLightbox();
   });
+
+  /* ---------- quote wall modules (on talk cards) ---------- */
+  if (window.QuotesUI) {
+    window.QuotesUI.syncLang(currentLang);
+    window.QuotesUI.mountCards();
+  }
 
   applyLang(currentLang);
 })();

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="周鹏（老周聊架构）演讲档案的观点库：按主题检索五场技术分享里的金句，一键复制引用。" />
+  <meta name="theme-color" content="#17130f" />
+  <title>观点库 · 周鹏的演讲档案</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2317130f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ff5a24' font-family='serif'%3E周%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="返回首页">
+        <span class="brand__mark">周</span>
+        <span class="brand__text"><strong>周鹏的演讲档案</strong></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="index.html#about" class="nav__link">关于讲者</a>
+        <a href="index.html#talks" class="nav__link">演讲档案</a>
+        <a href="quotes.html" class="nav__link is-active">观点库</a>
+        <a href="index.html#thread" class="nav__link">主题脉络</a>
+        <a href="index.html#contact" class="nav__link">商务合作</a>
+      </nav>
+      <div class="site-header__end">
+        <span class="lang-switch" role="group" aria-label="Language"><button class="is-active" type="button" data-lang="zh">中</button><span class="lang-switch__slash">/</span><button type="button" data-lang="en">EN</button></span>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="quotes-hero" id="top">
+      <div class="hero__noise" aria-hidden="true"></div>
+      <div class="wrap quotes-hero__inner">
+        <span class="quotes-hero__index section-index section-index--light">IDEA LIBRARY · 2026</span>
+        <h1 class="quotes-hero__title"><span>观点</span><em>库</em></h1>
+        <p class="quotes-hero__lead">把每场演讲里最值得记住的句子，按主题重新排列。<br />金句墙用来读，观点索引用来找，引用卡片用来带走。</p>
+        <div class="quotes-hero__stats">
+          <span><strong id="hero-quote-count">23</strong> 条观点</span>
+          <span><strong>08</strong> 个主题</span>
+          <span><strong>05</strong> 场演讲</span>
+        </div>
+      </div>
+      <div class="quotes-hero__ticker" aria-hidden="true"><div class="hero__ticker-track">
+        <span>CONTEXT ENGINEERING</span><i>✳</i><span>AGENT ORCHESTRATION</span><i>✳</i><span>OBSERVABILITY</span><i>✳</i><span>ARCHITECTURE</span><i>✳</i><span>DATA GOVERNANCE</span><i>✳</i>
+        <span>CONTEXT ENGINEERING</span><i>✳</i><span>AGENT ORCHESTRATION</span><i>✳</i><span>OBSERVABILITY</span><i>✳</i><span>ARCHITECTURE</span><i>✳</i><span>DATA GOVERNANCE</span><i>✳</i>
+      </div></div>
+    </section>
+
+    <section class="section quotes-section">
+      <div class="wrap">
+        <div id="quotes-app"></div>
+        <p class="quotes-back"><a href="index.html#talks">← 返回演讲档案</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div><span class="footer__kicker">NEXT TALK</span><p>下一场，现场见。</p></div>
+        <a class="footer__back" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer__word" aria-hidden="true">SPEECH TRACE</div>
+      <div class="footer__bottom">
+        <span>© 2026 周鹏 ·「老周聊架构」</span>
+        <span>SHENZHEN, CHINA · 演讲档案 01—05</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/quotes.js"></script>
+  <script src="quotes-ui.js"></script>
+  <script src="quotes-page.js"></script>
+</body>
+</html>
