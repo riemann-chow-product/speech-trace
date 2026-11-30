@@ -9,6 +9,7 @@ A personal site for Zhou Peng (Laozhou), creator of the "Laozhou on Architecture
 - Bilingual UI (Chinese / English) with the choice saved in `localStorage`
 - Talk archive in reverse chronological order, with theme filters and poster lightbox
 - Full-width auto-playing 3D carousel of 11 on-site photos (arrows, dots, hover pause)
+- Business contact section with WeChat QR code, email, and portfolio link
 - Responsive layout for desktop and mobile
 - Pure static HTML/CSS/JS — no build step or runtime dependencies
 
@@ -31,7 +32,8 @@ Then visit http://localhost:4173.
 ├── script.js               # i18n, carousel, filters, nav, lightbox
 ├── assets/
 │   ├── talks/              # Five talk posters
-│   └── gallery/            # Eleven on-site photos
+│   ├── gallery/            # Eleven on-site photos
+│   └── wechat-qr.jpg       # WeChat QR for business contact
 ├── CNAME                   # Custom domain for GitHub Pages
 └── LICENSE
 ```
@@ -59,6 +61,7 @@ The site is published with GitHub Pages from the `main` branch, root directory. 
 - 中英文切换，选择保存在浏览器本地
 - 演讲档案按时间倒序排列，支持主题筛选与海报大图预览
 - 11 张现场照片的全宽 3D 自动轮播，支持箭头、圆点、悬停暂停
+- 商务合作板块：微信二维码、联系邮箱与作品集链接
 - 桌面与移动端自适应
 - 纯静态站点，无需构建，无运行时依赖
 
@@ -81,7 +84,8 @@ python3 -m http.server 4173
 ├── script.js               # 多语言、轮播、筛选、导航、图片弹窗
 ├── assets/
 │   ├── talks/              # 五场演讲海报
-│   └── gallery/            # 十一张现场照片
+│   ├── gallery/            # 十一张现场照片
+│   └── wechat-qr.jpg       # 商务合作微信二维码
 ├── CNAME                   # GitHub Pages 自定义域名
 └── LICENSE
 ```
