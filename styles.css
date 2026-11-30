@@ -274,11 +274,11 @@ img { display: block; max-width: 100%; }
   border-radius: 50%; opacity: 0; transform: translateY(6px); transition: opacity .25s, transform .25s;
 }
 .media-button:hover .media-button__zoom, .media-button:focus-visible .media-button__zoom { opacity: 1; transform: none; }
-.talk-card:nth-child(1) .media-button img { object-position: center 14%; }
-.talk-card:nth-child(2) .media-button img { object-position: center 22%; }
+.talk-card:nth-child(1) .media-button img { object-position: center 18%; }
+.talk-card:nth-child(2) .media-button img { object-position: center 8%; }
 .talk-card:nth-child(3) .media-button img { object-position: center 48%; }
-.talk-card:nth-child(4) .media-button img { object-position: center 8%; }
-.talk-card:nth-child(5) .media-button img { object-position: center 18%; }
+.talk-card:nth-child(4) .media-button img { object-position: center 22%; }
+.talk-card:nth-child(5) .media-button img { object-position: center 14%; }
 .talk-card__tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .talk-card__tags span {
   padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px;
