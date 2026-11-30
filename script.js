@@ -49,6 +49,71 @@
   }, { passive: true });
   updateActiveNav();
 
+  /* ---------- hero gallery carousel ---------- */
+  const gallery = document.querySelector('.hero__gallery');
+  if (gallery) {
+    const slides = Array.from(gallery.querySelectorAll('.gallery-slide'));
+    const dotsBox = document.getElementById('gallery-dots');
+    const counter = document.getElementById('gallery-counter');
+    const prevBtn = document.getElementById('gallery-prev');
+    const nextBtn = document.getElementById('gallery-next');
+    const galleryReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const pad2 = (n) => String(n).padStart(2, '0');
+    let active = 0;
+    let timer = null;
+
+    const dots = slides.map((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = 'gallery-dot';
+      dot.setAttribute('aria-label', '查看第 ' + (i + 1) + ' 张现场照片');
+      dot.addEventListener('click', () => { goTo(i); restart(); });
+      dotsBox?.appendChild(dot);
+      return dot;
+    });
+
+    function render() {
+      const total = slides.length;
+      slides.forEach((slide, i) => {
+        let offset = (i - active + total) % total;
+        if (offset > total / 2) offset -= total;
+        slide.classList.toggle('is-active', offset === 0);
+        slide.classList.toggle('is-prev', offset === -1);
+        slide.classList.toggle('is-next', offset === 1);
+        slide.setAttribute('aria-hidden', offset === 0 ? 'false' : 'true');
+      });
+      dots.forEach((dot, i) => dot.classList.toggle('is-active', i === active));
+      if (counter) counter.textContent = pad2(active + 1) + ' — ' + pad2(total);
+    }
+
+    function goTo(index) {
+      active = (index + slides.length) % slides.length;
+      render();
+    }
+    function next() { goTo(active + 1); }
+    function prev() { goTo(active - 1); }
+    function start() {
+      if (!galleryReduce && !timer) timer = window.setInterval(next, 3200);
+    }
+    function stop() {
+      if (timer) { window.clearInterval(timer); timer = null; }
+    }
+    function restart() { stop(); start(); }
+
+    prevBtn?.addEventListener('click', () => { prev(); restart(); });
+    nextBtn?.addEventListener('click', () => { next(); restart(); });
+    gallery.addEventListener('mouseenter', stop);
+    gallery.addEventListener('mouseleave', start);
+    gallery.addEventListener('focusin', stop);
+    gallery.addEventListener('focusout', start);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stop(); else start();
+    });
+
+    render();
+    start();
+  }
+
   /* ---------- scroll reveal ---------- */
   const revealTargets = document.querySelectorAll(
     '.section-head, .about__prose, .about__facts, .stat, .talk-card, .thread__head, .thread__rail li'

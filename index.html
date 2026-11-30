@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="周鹏（老周聊架构）的演讲档案：2026 年在深圳参与的五场技术分享，从 Apache Pulsar、AgentScope 到 AI Native 架构范式。" />
   <meta name="theme-color" content="#17130f" />
-  <title>周鹏 · 演讲档案 SPEECH TRACE</title>
+  <title>周鹏的演讲档案 · 2026 演讲记录</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2317130f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ff5a24' font-family='serif'%3E周%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,14 +19,17 @@
     <div class="site-header__inner">
       <a class="brand" href="#top" aria-label="返回首页">
         <span class="brand__mark">周</span>
-        <span class="brand__text"><strong>周鹏</strong><small>SPEECH TRACE · 2026</small></span>
+        <span class="brand__text"><strong>周鹏的演讲档案</strong></span>
       </a>
       <nav class="nav" id="nav" aria-label="主导航">
         <a href="#about" class="nav__link">关于讲者</a>
         <a href="#talks" class="nav__link">演讲档案</a>
         <a href="#thread" class="nav__link">主题脉络</a>
       </nav>
-      <div class="site-header__end"><span class="pulse-dot" aria-hidden="true"></span> 深圳 · SHENZHEN</div>
+      <div class="site-header__end">
+        <span class="latest"><span class="latest__label">最近一场</span><span class="latest__city">深圳 11.28</span><a class="latest__link" href="#talks">看回顾 ↗</a></span>
+        <span class="lang-switch" aria-label="语言：中文"><span class="is-active">中</span><span class="lang-switch__slash">/</span><span>EN</span></span>
+      </div>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
   </header>
@@ -50,15 +53,30 @@
           </div>
         </div>
 
-        <aside class="hero__card" aria-label="讲者现场海报">
-          <div class="hero__card-img">
-            <img src="assets/talks/talk-02-data-sharing.jpg" alt="2026 腾讯云粤港澳大湾区架构师峰会上周鹏的现场海报" />
+        <aside class="hero__gallery" aria-label="现场影像轮播" aria-roledescription="carousel">
+          <div class="hero__gallery-stage" id="gallery-stage">
+            <figure class="gallery-slide is-active"><img src="assets/gallery/gallery-01.jpg" alt="周鹏在 IF Club 活动中演讲，屏幕写着「先建评测，再谈智能」" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-02.jpg" alt="IF Club 活动大合影" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-03.jpg" alt="OceanBase 活动大合影" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-04.jpg" alt="周鹏在 OceanBase 活动中讲解 seekdb 与 Agent-Hub" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-05.jpg" alt="周鹏在 agent-hub 分享会上演讲" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-06.jpg" alt="AAIF 深圳 1024 Meetup 现场合影" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-07.jpg" alt="AAIF 深圳活动现场合影" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-08.jpg" alt="周鹏在腾讯云架构师峰会圆桌上发言" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-09.jpg" alt="腾讯云架构师峰会现场观众席" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-10.jpg" alt="周鹏在腾讯云架构师沙龙分享「模型之上的 Agent 工程与架构」" loading="lazy" /></figure>
+            <figure class="gallery-slide"><img src="assets/gallery/gallery-11.jpg" alt="周鹏在 Apache Pulsar 分享现场演讲" loading="lazy" /></figure>
+          </div>
+          <div class="hero__gallery-ui">
+            <button class="gallery-arrow gallery-arrow--prev" id="gallery-prev" type="button" aria-label="上一张现场照片">←</button>
+            <div class="gallery-dots" id="gallery-dots"></div>
+            <button class="gallery-arrow gallery-arrow--next" id="gallery-next" type="button" aria-label="下一张现场照片">→</button>
           </div>
           <div class="hero__card-caption">
-            <span>01 — 05</span>
-            <span>05 场公开分享 <em>／</em> 01 座城市</span>
+            <span id="gallery-counter">01 — 11</span>
+            <span>现场影像 <em>／</em> MOMENTS</span>
           </div>
-          <span class="hero__card-sticker">SPEAKER<br />ARCHIVE</span>
+          <span class="hero__card-sticker">ON<br />TOUR</span>
         </aside>
       </div>
 
