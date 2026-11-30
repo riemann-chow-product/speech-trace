@@ -28,7 +28,7 @@
       </nav>
       <div class="site-header__end">
         <span class="latest"><span class="latest__label">最近一场</span><span class="latest__city">深圳 11.28</span><a class="latest__link" href="#talks">看回顾 ↗</a></span>
-        <span class="lang-switch" aria-label="语言：中文"><span class="is-active">中</span><span class="lang-switch__slash">/</span><span>EN</span></span>
+        <span class="lang-switch" role="group" aria-label="Language"><button class="is-active" type="button" data-lang="zh">中</button><span class="lang-switch__slash">/</span><button type="button" data-lang="en">EN</button></span>
       </div>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
     </div>
@@ -66,8 +66,8 @@
         </aside>
 
         <div class="hero__actions">
+          <a class="btn btn--line" href="#about">认识作者 <span aria-hidden="true">→</span></a>
           <a class="btn btn--solid" href="#talks">浏览 05 场演讲 <span aria-hidden="true">↗</span></a>
-          <a class="btn btn--line" href="#about">认识讲者 <span aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -88,7 +88,6 @@
             <span class="section-index">01 / ABOUT</span>
             <h2 class="section-title">关于<span>讲者</span></h2>
           </div>
-          <p class="section-head__note">一个人，一条技术主线，<br />和一群愿意把问题讲透的人。</p>
         </div>
 
         <div class="about__grid">
