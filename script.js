@@ -255,7 +255,7 @@
     '回到顶部': 'Back to top',
     '© 2026 周鹏 ·「老周聊架构」': '© 2026 Zhou Peng · “Laozhou on Architecture”',
     'SHENZHEN, CHINA · 演讲档案 01—05': 'SHENZHEN, CHINA · Talk archive 01—05',
-    'SHENZHEN, CHINA · 演讲档案 01—06': 'SHENZHEN, CHINA · Talk archive 01—06'
+    'SHENZHEN, CHINA · 演讲档案 01—06': 'SHENZHEN, CHINA · Talk archive 01—06',
     'A2A over MQTT': 'A2A over MQTT',
     'Agent 协作底座': 'Agent collaboration fabric',
     '从 MQTT Broker 到 Agent 协作底座：GroveMQ 的 A2A over MQTT 实践': 'From MQTT Broker to an Agent Collaboration Fabric: GroveMQ’s A2A over MQTT Practice',
