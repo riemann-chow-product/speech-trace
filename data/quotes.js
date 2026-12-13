@@ -4,6 +4,13 @@
 
   /* ---------- talk references ---------- */
   const TALKS = {
+    'talk-06': {
+      title: '从 MQTT Broker 到 Agent 协作底座：GroveMQ 的 A2A over MQTT 实践',
+      titleEn: 'From MQTT Broker to an Agent Collaboration Fabric: GroveMQ’s A2A over MQTT Practice',
+      date: '2026.12.12',
+      shortZh: 'GroveMQ',
+      shortEn: 'GroveMQ'
+    },
     'talk-05': {
       title: '从 Cloud Native 到 AI Native：架构范式的跃迁与重构',
       titleEn: 'From Cloud Native to AI Native: The Shift and Reinvention of Architecture Paradigms',
@@ -55,6 +62,43 @@
 
   /* ---------- quotes ---------- */
   const QUOTES = [
+    /* talk 06 — GroveMQ / A2A over MQTT */
+    {
+      id: 'qn06-01', talkId: 'talk-06', date: '2026.12.12',
+      zh: 'Agent 之间要协作，缺的不是又一个 API，而是一层所有 Agent 都听得懂的消息底座。',
+      en: 'What agents need for collaboration is not another API, but a messaging fabric every agent can understand.',
+      topic: '智能体编排', topicEn: 'Agent orchestration',
+      context: '开场 · 为什么是 MQTT', contextEn: 'Opening · Why MQTT'
+    },
+    {
+      id: 'qn06-02', talkId: 'talk-06', date: '2026.12.12',
+      zh: 'A2A over MQTT 的关键，是把「对话」沉淀成可持久化、可回放的消息，而不是一次性的请求。',
+      en: 'The key to A2A over MQTT is turning conversations into durable, replayable messages rather than one-off requests.',
+      topic: '数据底座', topicEn: 'Data infrastructure',
+      context: '协议设计', contextEn: 'Protocol design'
+    },
+    {
+      id: 'qn06-03', talkId: 'talk-06', date: '2026.12.12',
+      zh: '重启之后状态还在，Agent 的协作才算真正开始。',
+      en: 'Only when state survives a restart does agent collaboration truly begin.',
+      topic: '分布式系统', topicEn: 'Distributed systems',
+      context: '持久化与恢复', contextEn: 'Persistence and recovery'
+    },
+    {
+      id: 'qn06-04', talkId: 'talk-06', date: '2026.12.12',
+      zh: 'Broker 不只是转发消息，它在 Agent 协作里承担的是身份、秩序与可追溯性。',
+      en: 'A broker does more than forward messages—it provides identity, order, and traceability in agent collaboration.',
+      topic: '智能体编排', topicEn: 'Agent orchestration',
+      context: 'Broker 的角色', contextEn: 'The broker’s role'
+    },
+    {
+      id: 'qn06-05', talkId: 'talk-06', date: '2026.12.12',
+      zh: '把协议能力翻译成工程实践，才谈得上让 Agent 真正跑在生产的消息系统之上。',
+      en: 'Only by translating protocol capabilities into engineering practice can agents truly run on a production messaging system.',
+      topic: '工程实践', topicEn: 'Engineering practice',
+      context: '结语', contextEn: 'Closing'
+    },
+
     /* talk 05 — AI Native */
     {
       id: 'qn05-01', talkId: 'talk-05', date: '2026.11.28',

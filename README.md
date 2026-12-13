@@ -60,7 +60,7 @@ The site is published with GitHub Pages from the `main` branch, root directory. 
 
 # 中文说明
 
-**Speech Trace** 是周鹏（「老周聊架构」主理人、腾讯云架构师深圳同盟理事）的个人演讲档案站，记录他 2026 年在深圳参与的五场技术分享，主题从 Apache Pulsar 的存储计算分离一直延伸到 AI Native 架构。
+**Speech Trace** 是周鹏（「老周聊架构」主理人、腾讯云架构师深圳同盟理事）的个人演讲档案站，记录他 2026 年在深圳参与的六场技术分享，主题从 Apache Pulsar 的存储计算分离一直延伸到 AI Native 架构。
 
 **线上地址：** https://speech-trace.riemann-chow.cn
 
@@ -70,7 +70,7 @@ The site is published with GitHub Pages from the `main` branch, root directory. 
 - 演讲档案按时间倒序排列，支持主题筛选与海报大图预览
 - 11 张现场照片的全宽 3D 自动轮播，支持箭头、圆点、悬停暂停
 - 每场演讲卡片底部的金句墙：可展开，支持金句墙 / 观点索引双视图与一键复制引用
-- 全局观点库（`quotes.html`）：23 条中英双语金句，支持搜索与按主题、演讲筛选
+- 全局观点库（`quotes.html`）：28 条中英双语金句，支持搜索与按主题、演讲筛选
 - 商务合作板块：微信二维码、联系邮箱与作品集链接
 - 桌面与移动端自适应
 - 纯静态站点，无需构建，无运行时依赖
@@ -94,11 +94,11 @@ python3 -m http.server 4173
 ├── styles.css              # 设计变量、布局与响应式样式
 ├── script.js               # 多语言、轮播、筛选、导航、图片弹窗
 ├── data/
-│   └── quotes.js           # 23 条双语金句 + 主题 + 演讲索引
+│   └── quotes.js           # 28 条双语金句 + 主题 + 演讲索引
 ├── quotes-ui.js            # 金句墙 / 观点库共享渲染逻辑
 ├── quotes-page.js          # 观点库页面初始化与多语言
 ├── assets/
-│   ├── talks/              # 五场演讲海报
+│   ├── talks/              # 六场演讲海报
 │   ├── gallery/            # 十一张现场照片
 │   └── wechat-qr.jpg       # 商务合作微信二维码
 ├── CNAME                   # GitHub Pages 自定义域名
